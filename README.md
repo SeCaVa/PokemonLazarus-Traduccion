@@ -32,13 +32,13 @@ Traducción no oficial al **castellano de España** de **Pokémon Lazarus**, el 
 
 Este repositorio solo contiene el parche **`PokemonLazarus_es.bps`**. Descárgalo desde la sección [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Versión actual: v1.1.** Saltos de línea reajustados en todo el juego, «Arm. Auspiciosa» y retoques de género y términos. Compatible con partidas guardadas. CRC32 de la ROM traducida: `391FF341`.
+**Versión actual: v1.11.** Gráficos «APLAUSOS» y «ÁREA / SIN DATOS» traducidos, unos ochenta diálogos reescritos para no partir nombres entre líneas y mayúsculas de rótulos unificadas. Compatible con partidas guardadas. CRC32 de la ROM traducida: `ED794FD7`.
 
 El parche se aplica **directamente sobre Esmeralda en inglés** (lleva Lazarus v2 incluido):
 
 1. Consigue tu propia ROM de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Si el CRC32 no coincide (Esmeralda española, otra región o una ROM ya parcheada), el juego no funcionará bien.
 2. Aplica `PokemonLazarus_es.bps` a esa ROM con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) u otro programa compatible con parches BPS.
-3. Juega la ROM resultante (CRC32 `391FF341`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
+3. Juega la ROM resultante (CRC32 `ED794FD7`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
 
 **Este repositorio no incluye ninguna ROM.**
 
@@ -94,7 +94,7 @@ Unofficial **Castilian Spanish** (Spain) translation of **Pokémon Lazarus**, th
 
 This repository only contains the **`PokemonLazarus_es.bps`** patch. Download it from [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Current version: v1.1.** Line breaks readjusted across the game, «Arm. Auspiciosa» and gender and term touch-ups. Compatible with existing saves. Translated ROM CRC32: `391FF341`.
+**Current version: v1.11.** «APLAUSOS» and «ÁREA / SIN DATOS» graphics translated, about eighty dialogues rewritten so names are not split across lines, and unified label capitalization. Compatible with existing saves. Translated ROM CRC32: `ED794FD7`.
 
 The patch applies **directly to English Emerald** (Lazarus v2 is included):
 
