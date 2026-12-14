@@ -32,13 +32,13 @@ Traducción no oficial al **castellano de España** de **Pokémon Lazarus**, el 
 
 Este repositorio solo contiene el parche **`PokemonLazarus_es.bps`**. Descárgalo desde la sección [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Versión actual: v1.12.** Sin cambios en los textos: añade la ficha para que SeCaVa's PokeDaisy reconozca la traducción. Compatible con partidas guardadas. CRC32 de la ROM traducida: `7499855E`.
+**Versión actual: v1.13.** Dos llamadas del PokéNav reescritas para que quepan con nombres largos y «N» más gruesa en fuentes y rótulos. Compatible con partidas guardadas. CRC32 de la ROM traducida: `0EDB2D7C`.
 
 El parche se aplica **directamente sobre Esmeralda en inglés** (lleva Lazarus v2 incluido):
 
 1. Consigue tu propia ROM de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Si el CRC32 no coincide (Esmeralda española, otra región o una ROM ya parcheada), el juego no funcionará bien.
 2. Aplica `PokemonLazarus_es.bps` a esa ROM con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) u otro programa compatible con parches BPS.
-3. Juega la ROM resultante (CRC32 `7499855E`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
+3. Juega la ROM resultante (CRC32 `0EDB2D7C`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
 
 **Este repositorio no incluye ninguna ROM.**
 
@@ -94,7 +94,7 @@ Unofficial **Castilian Spanish** (Spain) translation of **Pokémon Lazarus**, th
 
 This repository only contains the **`PokemonLazarus_es.bps`** patch. Download it from [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Current version: v1.12.** No text changes: adds the profile so SeCaVa's PokeDaisy recognises the translation. Compatible with existing saves. Translated ROM CRC32: `7499855E`.
+**Current version: v1.13.** Two PokéNav calls rewritten so they fit with long names, and a thicker «N» in fonts and labels. Compatible with existing saves. Translated ROM CRC32: `0EDB2D7C`.
 
 The patch applies **directly to English Emerald** (Lazarus v2 is included):
 
