@@ -32,13 +32,13 @@ Traducción no oficial al **castellano de España** de **Pokémon Lazarus**, el 
 
 Este repositorio solo contiene el parche **`PokemonLazarus_es.bps`**. Descárgalo desde la sección [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Versión actual: v1.15.** En combate, «rival», «aliado» y «alguien» ya no salen con la primera letra inglesa; nombres oficiales de los movimientos Z, Dinamax y Gigamax, e «INHIB.» en los concursos. Compatible con partidas guardadas. CRC32 de la ROM traducida: `2879965F`.
+**Versión actual: v1.16.** Plurales de objetos corregidos («Elixires», «Protectores»), mensajes de cantidad de la mochila y el PC reescritos («¿Cuántas unidades de X tiras?»), resumen del Pokémon que cabe con cualquier lugar el billete del ferry con el nombre correcto de las islas (Prima, Secunda y Tera) y el aviso del Tubo de Pokécubos sin partir el nombre. Compatible con partidas guardadas. CRC32 de la ROM traducida: `E340DEC6`.
 
 El parche se aplica **directamente sobre Esmeralda en inglés** (lleva Lazarus v2 incluido):
 
 1. Consigue tu propia ROM de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Si el CRC32 no coincide (Esmeralda española, otra región o una ROM ya parcheada), el juego no funcionará bien.
 2. Aplica `PokemonLazarus_es.bps` a esa ROM con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) u otro programa compatible con parches BPS.
-3. Juega la ROM resultante (CRC32 `2879965F`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
+3. Juega la ROM resultante (CRC32 `E340DEC6`) en un emulador preciso (por ejemplo, mGBA) o en una consola.
 
 **Este repositorio no incluye ninguna ROM.**
 
@@ -94,7 +94,7 @@ Unofficial **Castilian Spanish** (Spain) translation of **Pokémon Lazarus**, th
 
 This repository only contains the **`PokemonLazarus_es.bps`** patch. Download it from [Releases](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/latest).
 
-**Current version: v1.15.** Battle prefixes («rival», «aliado», «alguien») no longer start with the English first letter; official Spanish names for Z-Moves, Max Moves and G-Max Moves, and «INHIB.» in contests. Compatible with existing saves. Translated ROM CRC32: `2879965F`.
+**Current version: v1.16.** Item plurals fixed («Elixires», «Protectores»), bag and PC quantity prompts rewritten («How many units of X…»), the Pokémon summary now fits any location, and the ferry ticket names the islands correctly (Prima, Secunda and Tera) and the Pokéball Tube message no longer splits its name. Compatible with existing saves. Translated ROM CRC32: `E340DEC6`.
 
 The patch applies **directly to English Emerald** (Lazarus v2 is included):
 
